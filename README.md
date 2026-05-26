@@ -1,15 +1,36 @@
-- 👋 Hi, I’m momogodiyvan
--Software Engineer focused on building robust back-end systems and intuitive front-end interfaces.
-Tech Stack: JavaScript, React, Node.js, Python, PostgreSQL, Docker.
+# 👋 Hi, I'm Momo Godi Yvan
 
--A young Cameroonian developer passionate about leveraging technology to solve real-world problems across Africa and beyond.
-Committed to lifelong learning and maintaining a happy, collaborative mindset in every project. 🚀
+## Full-Stack Software Engineer | React • Node.js • Python • Flutter | DevOps Learner
 
-- 📫 contact me by email ay yvangodimomo@gmail.com or my whatsapp (+237) 6-95-92-20-65
-- 💼 Looking for new opportunities
+Passionate Cameroonian software engineer focused on building scalable web, mobile, and cloud solutions that solve real-world problems across Africa and beyond.
 
+I specialize in designing robust back-end architectures, modern front-end interfaces, and business-oriented digital platforms with a strong focus on performance, usability, and scalability.
 
-<!---
-momogodi2000/momogodi2000 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### 🚀 Tech Stack
+- Frontend: React, Next.js, TailwindCSS
+- Backend: Node.js, Express, Django
+- Mobile/Desktop: Flutter
+- Database: PostgreSQL, SQLite, NeonDB
+- DevOps & Cloud: Docker, GitHub Actions, CI/CD, Vercel, netfily
+- Tools: Git, Prisma, REST APIs, Linux
+
+### 🌍 Current Focus
+- SaaS & ERP platforms
+- Offline-first business applications
+- AI-powered digital solutions
+- Cloud & DevOps engineering
+- Digital transformation for African businesses
+
+### 💼 Open To
+- Full-Stack Developer opportunities
+- Remote collaborations
+- Freelance & consulting projects
+- Open-source contributions
+
+### 📫 Contact
+- Email: yvangodimomo@gmail.com
+- WhatsApp: +237 6 95 92 20 65
+- Portfolio: momogodiyvan-portfolio.netlify.app
+- Company: monthenetwork.com
+
+> “Technology becomes powerful when it solves real human problems.”
