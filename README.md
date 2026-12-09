@@ -29,8 +29,8 @@ I specialize in designing robust back-end architectures, modern front-end interf
 
 ### 📫 Contact
 - Email: yvangodimomo@gmail.com
-- WhatsApp: +237 6 95 92 20 65
-- Portfolio: momogodiyvan-portfolio.netlify.app
+- WhatsApp: 652032312/ +237 6 95 92 20 65 
+- Portfolio: (https://momoyvanportfolio.org/)
 - Company: monthenetwork.com
 
 > “Technology becomes powerful when it solves real human problems.”
