@@ -34,13 +34,27 @@ I’m Yvan, a software engineer and IT project lead based in Yaoundé, Cameroon.
 
 I hold a Software Engineering degree from the **Institut Africain d'Informatique (IAI Cameroon, 180 ECTS)** and am currently pursuing a **Master 1 in Information Systems Security (SSI) at Institut Saint Jean de Yaoundé**.
 
+My Master's studies are strengthening the foundations I apply to real systems: **information security principles (confidentiality, integrity and availability), security governance and risk awareness, cryptography, network administration, information-systems architecture, and secure infrastructure design**.
+
+### Master 1 SSI — competency areas
+
+- **Information security foundations:** confidentiality, integrity, availability (CIA), authentication, access control, security policies, and the fundamentals of protecting information assets.
+- **Risk and incident management:** threat identification, vulnerability and risk assessment, security controls, incident response principles, and continuity considerations.
+- **Network administration and security:** OSI and TCP/IP models, IPv4/IPv6 addressing, subnetting, network protocols, segmentation concepts, diagnostics, and troubleshooting.
+- **Information-systems architecture:** enterprise and IS architecture, layered systems, APIs, infrastructure and cloud concepts, UML modelling, interoperability, and resilience.
+- **Cryptography and data protection:** cryptographic principles, hashing, encryption concepts, integrity verification, and secure handling of sensitive information.
+- **Computer science foundations:** algorithms, data structures, binary representation, computational complexity, and technical problem-solving.
+- **Professional technical English:** reading technical documentation and communicating about IT and security topics.
+
+These are areas of academic study and continuing development—not a claim of professional certification or mastery in every discipline.
+
 Two questions shape my design decisions. **What can people still do when the connection drops? Who should be able to see or change their data?** They guide how I design offline storage, APIs and access controls.
 
 ## Selected work
 
 | Project / product | Focus |
 |---|---|
-| **Opportunex 2.0** | Privacy-first desktop software, local engine architecture, and protected data workflows. |
+| **Monthe Recovery** | Open-source Rust desktop and CLI project for offline storage-media diagnosis, file recovery, verification, and disk imaging for drives, USB sticks, and memory cards. The project is currently an early, unsigned release; real data erasure is disabled, and hardware-level validation has not been completed. |\n| **Opportunex 2.0** | Privacy-first desktop software, local engine architecture, and protected data workflows. |
 | **[SecureLearn by PROTÈGE QV](https://protegeqvsecurelearn.com/)** | Helps people without an IT background learn cybersecurity in French or English through placement tests, guided lessons and an AI tutor. |
 | **ConstructEase Pro** | Helps construction teams plan projects, coordinate tasks and track progress on site. |
 | **MontheGestion** | Business management and OHADA-oriented ERP workflows for African SMEs. |
@@ -51,7 +65,7 @@ More context and project details: **[momoyvanportfolio.org](https://momoyvanport
 
 ## Current focus
 
-I’m exploring local AI processing for privacy-sensitive applications and improving how I test and deploy services with Docker and GitHub Actions. I’m especially interested in keeping cloud costs manageable for small teams.
+I’m developing **Monthe Recovery**, a Rust-based, offline-first utility for inspecting storage media, diagnosing file systems, recovering and verifying files, and creating disk images. I’m also exploring local AI processing for privacy-sensitive applications and improving how I test and deploy services with Docker and GitHub Actions. I’m especially interested in keeping cloud costs manageable for small teams.
 
 ## Technology
 
@@ -62,7 +76,7 @@ I choose tools according to the problem, deployment environment, and maintenance
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)\n![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
@@ -93,7 +107,7 @@ I choose tools according to the problem, deployment environment, and maintenance
 ![SQLCipher](https://img.shields.io/badge/SQLCipher-Privacy--focused-4B5563?style=flat-square)
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,dart,php,react,nextjs,tailwind,flutter,fastapi,django,nodejs,postgres,sqlite,mysql,prisma,docker,githubactions,linux,git&perline=10" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,dart,rust,php,react,nextjs,tailwind,flutter,fastapi,django,nodejs,postgres,sqlite,mysql,prisma,docker,githubactions,linux,git&perline=10" alt="Technology icons" />
 </div>
 
 ## GitHub activity
@@ -123,7 +137,7 @@ I'm open to:
 
   **Build with purpose. Engineer with discipline. Secure by design.**
 
-  <a href="https://momoyvanportfolio.org/">Portfolio</a> ·
+  <a href="https://github.com/momogodi2000/montherecovery">Monthe Recovery</a> ·\n  <a href="https://momoyvanportfolio.org/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/momo-godi-yvan-206642244/">LinkedIn</a> ·
   <a href="mailto:yvangodimomo@gmail.com">Email</a> ·
   <a href="https://monthenetwork.com/">ETS MONTHE NETWORK</a>
