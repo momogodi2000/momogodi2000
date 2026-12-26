@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 270" width="1080" height="270" role="img" aria-labelledby="title">
+<title id="title">Momo Godi Yvan • Full-stack software engineer in Cameroon</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#09152b"/><stop offset="1" stop-color="#103649"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8edddd" opacity=".21"/></pattern>
+
+</defs>
+<style>
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes flow{to{stroke-dashoffset:-80}}
+.top{animation:float 5s ease-in-out infinite}
+.trace{animation:flow 4s linear infinite}
+@media(prefers-reduced-motion:reduce){.top,.trace{animation:none}}
+</style>
+<rect fill="#09152b" width="1080" height="270" rx="18"/>
+<rect width="1080" height="270" rx="18" fill="url(#bg)"/>
+<path fill="url(#grid)" d="M580 0H1080V270H580Z"/>
+<g transform="translate(54 0)">
+<path stroke-width="6" stroke="#47dba8" d="M0 53h20"/><path stroke-width="6" stroke="#ff7573" d="M20 53h20"/><path stroke-width="6" stroke="#ffce68" d="M40 53h20"/>
+<text x="78" y="59" font-family="monospace" font-size="18" letter-spacing="3" fill="#9aeee0">CAMEROON</text>
+<text y="141" font-family="Arial,sans-serif" font-weight="700" font-size="66" letter-spacing="-2" fill="#fafcff">Momo Godi Yvan</text>
+<text y="201" font-family="Arial,sans-serif" font-size="32" fill="#c2dbe9">Full-stack software engineer</text>
+</g>
+<g fill="none" stroke="#62e4d2" stroke-width="2"><path class="trace" stroke-dasharray="5 15" d="M600 215h85l163-80 152-73h80M648 32l200 103 188 94h44"/></g>
+<g transform="translate(850 93)">
+<g transform="translate(0 86)" opacity=".85"><g ><path d="M-134 0 0-63 134 0V12L0 75-134 12Z" fill="#0c263b" stroke="#50c9c6"/><path d="M-134 0 0-63 134 0 0 63Z" fill="#19485e" stroke="#82ede0" stroke-width="2"/></g></g>
+<g transform="translate(0 43)" opacity=".85"><g ><path d="M-134 0 0-63 134 0V12L0 75-134 12Z" fill="#0c263b" stroke="#50c9c6"/><path d="M-134 0 0-63 134 0 0 63Z" fill="#19485e" stroke="#82ede0" stroke-width="2"/></g></g>
+<g transform="translate(0 0)" ><g class="top"><path d="M-134 0 0-63 134 0V12L0 75-134 12Z" fill="#0c263b" stroke="#50c9c6"/><path d="M-134 0 0-63 134 0 0 63Z" fill="#19485e" stroke="#82ede0" stroke-width="2"/><path d="M-30-14-62 0-30 14M30-14 62 0 30 14M14-23-14 23" stroke="#ffce68" stroke-width="7" stroke-linecap="round" fill="none"/></g></g>
+</g></svg>
