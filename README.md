@@ -7,9 +7,7 @@
 
 <div align="center">
 
-  <img src="https://avatars.githubusercontent.com/u/138445355?v=4" width="120" alt="Momo Godi Yvan's GitHub avatar" />
-
-  <h1>Hi, I'm Momo Godi Yvan 👋</h1>
+  <img src="./assets/yvan.svg" width="100%" alt="Momo Godi Yvan — Full-stack software engineer in Cameroon" />
 
   <h3>Software Engineer · Software Architecture · Cybersecurity & Information Systems Security</h3>
 
@@ -32,38 +30,28 @@
 
 ## About me
 
-I'm a Cameroonian software engineer and IT project lead based in Yaoundé. I design and build practical digital systems—from web platforms and desktop applications to business software and cybersecurity-focused solutions.
+I’m Yvan, a software engineer and IT project lead based in Yaoundé, Cameroon. I build web, mobile and desktop software for African businesses, from restaurant checkout systems to cybersecurity training platforms.
 
 I hold a Software Engineering degree from the **Institut Africain d'Informatique (IAI Cameroon, 180 ECTS)** and am currently pursuing a **Master 1 in Information Systems Security (SSI) at Institut Saint Jean de Yaoundé**.
 
-My work brings together software engineering, system architecture, security-by-design, and the realities of deploying technology in African organisations: connectivity constraints, offline operations, maintainability, data protection, and cost-conscious infrastructure.
-
-- 🧩 **Engineering:** full-stack web, desktop, APIs, business platforms, and system integration.
-- 🔐 **Security:** secure application design, access control, data protection, and applied information-systems security.
-- 🖥️ **Local-first systems:** offline-capable applications and privacy-conscious desktop architectures.
-- ☁️ **Delivery:** Docker, CI/CD, deployment workflows, and maintainable infrastructure.
-- 🌍 **Impact:** technology that addresses real operational needs for businesses, institutions, and communities.
-
-## What I'm building and exploring
-
-- Enterprise platforms, ERP systems, and business process automation.
-- Offline-first desktop and mobile applications.
-- Cybersecurity awareness, assessment, and learning platforms.
-- Privacy-first software architecture and secure local data storage.
-- AI-assisted and hybrid AI applications.
-- Cloud infrastructure, DevOps, and reliable software delivery.
+Two questions shape my design decisions. **What can people still do when the connection drops? Who should be able to see or change their data?** They guide how I design offline storage, APIs and access controls.
 
 ## Selected work
 
 | Project / product | Focus |
 |---|---|
 | **Opportunex 2.0** | Privacy-first desktop software, local engine architecture, and protected data workflows. |
-| **PROTÈGE QV SecureLearn** | Bilingual digital-security learning and assessment platform for organisations and communities. |
+| **[SecureLearn by PROTÈGE QV](https://protegeqvsecurelearn.com/)** | Helps people without an IT background learn cybersecurity in French or English through placement tests, guided lessons and an AI tutor. |
+| **ConstructEase Pro** | Helps construction teams plan projects, coordinate tasks and track progress on site. |
 | **MontheGestion** | Business management and OHADA-oriented ERP workflows for African SMEs. |
 | **EdenUp POS** | Offline-first restaurant point-of-sale workflows, including operational and service management. |
 | **Lecture+** | Digital library catalogue, resource management, and book reservation workflows. |
 
 More context and project details: **[momoyvanportfolio.org](https://momoyvanportfolio.org/)**.
+
+## Current focus
+
+I’m exploring local AI processing for privacy-sensitive applications and improving how I test and deploy services with Docker and GitHub Actions. I’m especially interested in keeping cloud costs manageable for small teams.
 
 ## Technology
 
